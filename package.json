@@ -11,9 +11,15 @@
   },
   "dependencies": {
     "@lukso/web-components": "1.163.0",
+    "@tailwindcss/typography": "0.5.19",
     "nuxt": "^4.2.0",
     "vue": "^3.5.22",
     "vue-router": "^4.6.3"
   },
-  "packageManager": "pnpm@10.20.0+sha512.cf9998222162dd85864d0a8102e7892e7ba4ceadebbf5a31f9c2fce48dfce317a9c53b9f6464d1ef9042cba2e02ae02a9f7c143a2b438cd93c91840f0192b9dd"
+  "packageManager": "pnpm@10.20.0+sha512.cf9998222162dd85864d0a8102e7892e7ba4ceadebbf5a31f9c2fce48dfce317a9c53b9f6464d1ef9042cba2e02ae02a9f7c143a2b438cd93c91840f0192b9dd",
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "6.14.0",
+    "sass": "1.93.3",
+    "sass-loader": "16.0.6"
+  }
 }

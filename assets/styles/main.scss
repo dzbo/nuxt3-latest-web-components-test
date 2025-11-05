@@ -1,0 +1,9 @@
+$font-file-path: '/assets/fonts';
+
+@import '@lukso/web-components/tools/sass/main';
+
+body {
+  height: 100%;
+  background-color: var(--neutral-98);
+  color: var(--neutral-20);
+}
