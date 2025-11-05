@@ -1,6 +1,6 @@
-$font-file-path: '/assets/fonts';
+$font-file-path: "/assets/fonts";
 
-@import '@lukso/web-components/tools/sass/main';
+@use "@lukso/web-components/tools/sass/main";
 
 body {
   height: 100%;

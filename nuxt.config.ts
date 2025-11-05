@@ -5,7 +5,8 @@ export default defineNuxtConfig({
   modules: ["@nuxtjs/tailwindcss"],
   tailwindcss: {
     configPath: "~/tailwind.config.js",
-    cssPath: "~/assets/styles/main.scss",
+    cssPath: false,
+    exposeConfig: true,
   },
   vue: {
     compilerOptions: {
